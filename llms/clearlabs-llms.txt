@@ -1,0 +1,24 @@
+# Clear Labs
+
+> Clear Labs builds fully automated next-generation sequencing (NGS) platforms and software for genomic analysis across clinical and food-safety testing. The company does not publish a public developer API program; this file catalogs its public web surface for reference.
+
+## Products
+- [Clear Dx](https://www.clearlabs.com/): Automated NGS platform for oncology research — solid tumor sequencing, liquid biopsy, and fusion detection.
+- [Clear Ix](https://www.clearlabs.com/): Automated NGS platform for infectious disease and microbial genomics research.
+- [Clear Safety](https://www.clearlabs.com/): NGS-based testing for Salmonella serotyping and Listeria persistence monitoring in food safety.
+
+## Docs
+- [Company](https://www.clearlabs.com/company/): About Clear Labs.
+- [Blog](https://www.clearlabs.com/blog/): Articles and updates.
+- [White Papers](https://www.clearlabs.com/white-paper/): Technical publications.
+- [Newsroom](https://www.clearlabs.com/newsroom/): Press and announcements.
+
+## Support
+- [Contact](https://www.clearlabs.com/contact-us/): Support and contact.
+
+## Legal
+- [Privacy Policy](https://www.clearlabs.com/privacy/)
+- [Terms of Use](https://www.clearlabs.com/termsofuse/)
+
+## Code
+- [GitHub Organization](https://github.com/clearlabs): Official GitHub org (no public repositories at time of writing).

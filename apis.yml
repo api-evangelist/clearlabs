@@ -1,7 +1,24 @@
 aid: clearlabs
-name: Clearlabs
-description: Clearlabs is a company surfaced as a portfolio company of felicis and added to the API Evangelist
-  network as a stub for enrichment. This profile is a lead awaiting the enrichment pipeline.
+name: Clear Labs
+description: Clear Labs builds fully automated next-generation sequencing (NGS) platforms and
+  software for genomic analysis across clinical and food-safety testing. Its products include
+  Clear Dx for oncology research (solid tumor sequencing, liquid biopsy, and fusion detection),
+  Clear Ix for infectious disease and microbial genomics research, and Clear Safety for NGS-based
+  Salmonella serotyping and Listeria persistence monitoring in food safety. The company operates
+  in the genomics, diagnostics, and biotechnology space and does not currently publish a public
+  developer API program.
+accessModel:
+  pricing: unknown
+  onboarding: unknown
+  trial: false
+  try_now: false
+  public: false
+  label: Unknown
+  confidence: low
+  source: []
+  generated: '2026-07-22'
+  method: derived
+image: https://avatars.githubusercontent.com/u/7798981?v=4
 url: https://raw.githubusercontent.com/api-evangelist/clearlabs/refs/heads/main/apis.yml
 x-type: company
 x-source: vc-portfolio
@@ -11,9 +28,16 @@ x-tier: stub
 x-tier-reason: portfolio-lead
 specificationVersion: '0.20'
 created: '2026-07-17'
-modified: '2026-07-17'
+modified: '2026-07-18'
 tags:
 - Company
+- Genomics
+- Sequencing
+- Infectious Disease
+- Food Safety
+- Oncology
+- Diagnostics
+- Biotechnology
 apis: []
 maintainers:
 - FN: Kin Lane
@@ -21,5 +45,24 @@ maintainers:
 - FN: APIs.json
   email: info@apis.io
 common:
+- type: DomainSecurity
+  url: security/clearlabs-domain-security.yml
+- type: LLMsTxt
+  url: llms/clearlabs-llms.txt
 - type: Website
   url: https://clearlabs.com
+- type: Blog
+  url: https://www.clearlabs.com/blog/
+- type: Support
+  url: https://www.clearlabs.com/contact-us/
+- type: PrivacyPolicy
+  url: https://www.clearlabs.com/privacy/
+- type: TermsOfService
+  url: https://www.clearlabs.com/termsofuse/
+- type: GitHubOrganization
+  url: https://github.com/clearlabs
+x-enrichment:
+  date: '2026-07-19'
+  status: backfilled
+  pass: local-v1
+  note: backfilled from .gitignore signal + verified work evidence
